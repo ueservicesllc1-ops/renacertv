@@ -1,8 +1,0 @@
-name = "renacer-tv-b2-upload"
-main = "b2-upload-worker.js"
-compatibility_date = "2025-01-01"
-
-[vars]
-B2_BUCKET_ID = "4c221b35f246abdea02b0a1a"
-B2_BUCKET_NAME = "renacertv"
-ALLOWED_ORIGIN = "*"

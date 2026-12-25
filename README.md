@@ -34,9 +34,9 @@ El archivo `.env` ya contiene tu configuración web de Firebase. En **Firebase C
 4. Inicia sesión en `/admin` y pulsa **«Cargar datos demo a Firestore»**.
 
 ### 3. Backblaze B2 (audios, fotos y videos propios)
-1. Crea un bucket público en [Backblaze B2](https://www.backblazeb2.com/) (ej. `renacertv-media`).
-2. **Opción rápida (URL pública directa)**: sube tus archivos MP3/JPG/MP4 al bucket, copia su URL pública (`https://f005.backblazeb2.com/file/tu-bucket/...`) y pégala desde `/admin`.
-3. **Opción integrada (subida directa desde `/admin`)**: despliega `worker/b2-upload-worker.js` en Cloudflare Workers (nunca pongas tu `B2_APPLICATION_KEY` en el frontend) y agrega `VITE_B2_UPLOAD_API_URL` en `.env`.
+1. Crea un bucket público en [Backblaze B2](https://www.backblazeb2.com/) (`renacertv`).
+2. En **Railway → Variables**, agrega `B2_KEY_ID`, `B2_APPLICATION_KEY`, `B2_BUCKET_ID` y `B2_BUCKET_NAME` (variables privadas del servidor `server.js`).
+3. Con esto podrás subir audios, fotos y videos directamente desde `/admin` usando el endpoint seguro `/api/b2-upload` en el mismo servidor Railway, o pegar URLs públicas directamente.
 
 ### 4. Reemplazar el logo
 El logo temporal azul y dorado está en `src/components/RenacerLogo.jsx` y `public/logo.svg`. Cuando tengas tu logo oficial (PNG/SVG), guárdalo en `public/logo.png` y reemplaza el SVG dentro de `RenacerLogo.jsx`.

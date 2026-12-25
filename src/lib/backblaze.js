@@ -1,18 +1,14 @@
 /**
  * Servicio de integración con Backblaze B2 para audios, videos propios y galería de fotos.
  *
- * Por seguridad, la Application Key de Backblaze B2 NUNCA debe colocarse en el frontend.
- * Para subidas directas desde el panel /admin:
- *  1) Despliega `worker/b2-upload-worker.js` en Cloudflare Workers (o tu backend Node).
- *  2) Define VITE_B2_UPLOAD_API_URL y VITE_B2_PUBLIC_BASE_URL en `.env`.
- *  3) El archivo se sube mediante el endpoint autenticado (Firebase ID Token) y
- *     devuelve la URL pública lista para guardarse en Firestore.
+ * Las llaves privadas (B2_KEY_ID, B2_APPLICATION_KEY) viven únicamente en las variables
+ * de entorno del servidor en Railway (`server.js` -> POST /api/b2-upload), nunca en el navegador.
  */
 
 export const b2Config = {
-  publicBaseUrl: (import.meta.env.VITE_B2_PUBLIC_BASE_URL || '').replace(/\/+$/, ''),
-  bucketName: import.meta.env.VITE_B2_BUCKET_NAME || '',
-  uploadApiUrl: (import.meta.env.VITE_B2_UPLOAD_API_URL || '').replace(/\/+$/, ''),
+  publicBaseUrl: (import.meta.env.VITE_B2_PUBLIC_BASE_URL || 'https://f005.backblazeb2.com/file/renacertv').replace(/\/+$/, ''),
+  bucketName: import.meta.env.VITE_B2_BUCKET_NAME || 'renacertv',
+  uploadApiUrl: (import.meta.env.VITE_B2_UPLOAD_API_URL || '/api/b2-upload').replace(/\/+$/, ''),
 };
 
 export function isB2UploadConfigured() {
@@ -21,12 +17,22 @@ export function isB2UploadConfigured() {
 
 export function resolveB2Url(pathOrUrl, customBaseUrl = '') {
   if (!pathOrUrl) return '';
-  if (/^https?:\/\//i.test(pathOrUrl) || pathOrUrl.startsWith('data:') || pathOrUrl.startsWith('/')) {
-    return pathOrUrl;
+  let fullUrl = pathOrUrl;
+  if (!/^https?:\/\//i.test(pathOrUrl) && !pathOrUrl.startsWith('data:') && !pathOrUrl.startsWith('/')) {
+    const base = (customBaseUrl || b2Config.publicBaseUrl).replace(/\/+$/, '');
+    fullUrl = base ? `${base}/${pathOrUrl.replace(/^\/+/, '')}` : pathOrUrl;
   }
-  const base = (customBaseUrl || b2Config.publicBaseUrl).replace(/\/+$/, '');
-  if (!base) return pathOrUrl;
-  return `${base}/${pathOrUrl.replace(/^\/+/, '')}`;
+
+  // En producción (Railway), pasa los archivos de Backblaze B2 por el proxy /api/b2-media para evitar CORS
+  if (
+    typeof window !== 'undefined' &&
+    window.location.port !== '5173' &&
+    /^https:\/\/f\d+\.backblazeb2\.com\/file\//i.test(fullUrl)
+  ) {
+    return `/api/b2-media?url=${encodeURIComponent(fullUrl)}`;
+  }
+
+  return fullUrl;
 }
 
 /**
