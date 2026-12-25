@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  /* Azul profundo & real */
+  --color-navy-950: #040a18;
+  --color-navy-900: #050d1e;
+  --color-navy-800: #091734;
+  --color-navy-700: #0e244f;
+  --color-navy-600: #15346e;
+  --color-royal-500: #2563eb;
+  --color-royal-400: #3b82f6;
+  --color-royal-300: #60a5fa;
+
+  /* Dorado metálico moderno */
+  --color-gold-600: #a67c00;
+  --color-gold-500: #d4af37;
+  --color-gold-400: #ecc94b;
+  --color-gold-300: #f8e28b;
+  --color-gold-200: #fbf0bf;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #050d1e;
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  /* Scrollbar sutil azul y dorado */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #040a18;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #15346e 0%, #a67c00 100%);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #2563eb 0%, #d4af37 100%);
+  }
+}
+
+/* Utilidades de marca */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #fbf0bf 0%, #ecc94b 35%, #d4af37 65%, #b8860b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #f5d365 0%, #d4af37 50%, #b08312 100%);
+}
+
+.gold-gradient-bg:hover {
+  background: linear-gradient(135deg, #fbf0bf 0%, #ecc94b 50%, #c99918 100%);
+}
+
+.glass-card {
+  background: linear-gradient(145deg, rgba(14, 36, 79, 0.42) 0%, rgba(5, 13, 30, 0.72) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card-gold {
+  background: linear-gradient(145deg, rgba(14, 36, 79, 0.48) 0%, rgba(5, 13, 30, 0.78) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.hero-radial {
+  background:
+    radial-gradient(ellipse 65% 55% at 75% 25%, rgba(37, 99, 235, 0.24), transparent 65%),
+    radial-gradient(ellipse 50% 45% at 20% 75%, rgba(212, 175, 55, 0.14), transparent 65%),
+    linear-gradient(180deg, rgba(5, 13, 30, 0.4) 0%, rgba(5, 13, 30, 0.85) 75%, #050d1e 100%);
+}
+
+.blue-grid-bg {
+  background-image:
+    linear-gradient(rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@keyframes pulse-live {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.2);
+  }
+}
+
+.animate-live-dot {
+  animation: pulse-live 1.6s ease-in-out infinite;
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+.animate-float-slow {
+  animation: float-slow 5s ease-in-out infinite;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom audio range slider */
+input[type='range'].gold-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(255, 255, 255, 0.15);
+  height: 4px;
+  border-radius: 9999px;
+  outline: none;
+}
+input[type='range'].gold-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: #ecc94b;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.65);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+input[type='range'].gold-range::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+input[type='range'].gold-range::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: none;
+  border-radius: 9999px;
+  background: #ecc94b;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.65);
+  cursor: pointer;
+}
