@@ -33,7 +33,7 @@ export default function HomePage() {
       <HeroBanner />
 
       {/* Franja: Transmitiendo Ahora / Próximo Programa */}
-      <section className="relative z-20 -mt-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative z-20 mt-4 sm:-mt-8 lg:-mt-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="glass-card-gold rounded-2xl p-5 sm:p-6 shadow-[0_18px_50px_rgba(0,0,0,0.45)] grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
           <div className="lg:col-span-5 flex items-start gap-4">
             <div className="w-12 h-12 rounded-2xl gold-gradient-bg text-[#050D1E] flex items-center justify-center shrink-0 shadow-[0_0_24px_rgba(212,175,55,0.4)]">

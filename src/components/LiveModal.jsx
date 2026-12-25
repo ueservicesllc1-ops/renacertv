@@ -35,7 +35,7 @@ export default function LiveModal() {
       onClick={() => setLiveOpen(false)}
     >
       <div
-        className="relative w-full max-w-4xl rounded-2xl overflow-hidden glass-card-gold shadow-[0_24px_80px_rgba(0,0,0,0.8)] animate-fade-in-up"
+        className="relative w-full max-w-4xl max-h-[92dvh] overflow-y-auto rounded-2xl glass-card-gold shadow-[0_24px_80px_rgba(0,0,0,0.8)] animate-fade-in-up"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between px-5 py-3.5 border-b border-white/10 bg-[#050D1E]/95">

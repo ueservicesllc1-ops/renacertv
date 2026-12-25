@@ -25,9 +25,9 @@ export default function RenacerLogo({
   }
 
   const wordmarkHeight =
-    size === 'sm' ? 'h-10 sm:h-11' : size === 'lg' ? 'h-16 sm:h-20' : 'h-12 sm:h-14';
+    size === 'sm' ? 'h-8 sm:h-10' : size === 'lg' ? 'h-14 sm:h-20' : 'h-10 sm:h-14';
   const badgeHeight =
-    size === 'sm' ? 'h-9 w-9' : size === 'lg' ? 'h-14 w-14' : 'h-11 w-11';
+    size === 'sm' ? 'h-8 w-8 sm:h-9 sm:w-9' : size === 'lg' ? 'h-12 w-12 sm:h-14 sm:w-14' : 'h-10 w-10 sm:h-11 sm:w-11';
 
   const src =
     variant === 'light'

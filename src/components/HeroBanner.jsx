@@ -25,8 +25,8 @@ export default function HeroBanner() {
   // Cuando el slide tiene video, se muestra limpio al frente, sin letras ni filtros encima
   if (videoUrl) {
     return (
-      <section className="relative bg-[#050D1E] pt-20 overflow-hidden">
-        <div className="relative w-full h-[56vw] min-h-[320px] max-h-[84vh] bg-black flex items-center justify-center">
+      <section className="relative bg-[#050D1E] pt-16 sm:pt-20 overflow-hidden">
+        <div className="relative w-full aspect-video sm:aspect-auto sm:h-[62vh] lg:h-[80vh] max-h-[84vh] bg-black flex items-center justify-center">
           <video
             key={active.id + '-vid'}
             src={videoUrl}
@@ -39,7 +39,7 @@ export default function HeroBanner() {
           />
 
           {slides.length > 1 && (
-            <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-20 flex items-center gap-3 px-4 py-2 rounded-full bg-[#050D1E]/70 backdrop-blur-md border border-white/15">
+            <div className="absolute bottom-3 sm:bottom-6 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2 sm:gap-3 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full bg-[#050D1E]/75 backdrop-blur-md border border-white/15">
               <button
                 onClick={() => setIndex((i) => (i - 1 + slides.length) % slides.length)}
                 className="w-7 h-7 rounded-full flex items-center justify-center text-white hover:text-[#ECC94B] cursor-pointer"
@@ -76,7 +76,7 @@ export default function HeroBanner() {
   }
 
   return (
-    <section className="relative min-h-[82vh] sm:min-h-[88vh] flex items-center overflow-hidden bg-[#050D1E] pt-20">
+    <section className="relative min-h-[72vh] sm:min-h-[82vh] lg:min-h-[88vh] flex items-center overflow-hidden bg-[#050D1E] pt-16 sm:pt-20">
       {/* Background image with smooth zoom */}
       <div className="absolute inset-0">
         <img

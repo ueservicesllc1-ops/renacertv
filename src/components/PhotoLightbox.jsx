@@ -105,11 +105,29 @@ export default function PhotoLightbox() {
         )}
       </div>
 
-      {/* Caption */}
+      {/* Caption + mobile navigation */}
       <div
-        className="mt-4 max-w-3xl text-center space-y-1 px-4"
+        className="mt-4 max-w-3xl text-center space-y-2 px-4"
         onClick={(e) => e.stopPropagation()}
       >
+        {lightboxList.length > 1 && (
+          <div className="flex sm:hidden items-center justify-center gap-4 pb-1">
+            <button
+              onClick={() =>
+                setActivePhotoIndex((i) => (i - 1 + lightboxList.length) % lightboxList.length)
+              }
+              className="px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-white inline-flex items-center gap-1"
+            >
+              <ChevronLeft className="w-4 h-4" /> Anterior
+            </button>
+            <button
+              onClick={() => setActivePhotoIndex((i) => (i + 1) % lightboxList.length)}
+              className="px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-white inline-flex items-center gap-1"
+            >
+              Siguiente <ChevronRight className="w-4 h-4" />
+            </button>
+          </div>
+        )}
         <h4 className="font-display font-semibold text-white text-base sm:text-lg">{photo.title}</h4>
         {photo.caption && <p className="text-sm text-slate-300">{photo.caption}</p>}
         {photo.date && (

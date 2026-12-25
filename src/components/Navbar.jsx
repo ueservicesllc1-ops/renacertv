@@ -39,8 +39,8 @@ export default function Navbar() {
           : 'bg-gradient-to-b from-[#040A18]/90 via-[#040A18]/55 to-transparent border-b border-white/5'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-        <Link to="/" className="shrink-0 focus:outline-none">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
+        <Link to="/" className="shrink-0 min-w-0 focus:outline-none">
           <RenacerLogo size="sm" />
         </Link>
 
@@ -100,7 +100,7 @@ export default function Navbar() {
 
       {/* Menú móvil */}
       {mobileOpen && (
-        <div className="lg:hidden bg-[#050D1E]/98 backdrop-blur-xl border-b border-[#D4AF37]/20 px-4 pt-2 pb-6 space-y-1">
+        <div className="lg:hidden bg-[#050D1E]/98 backdrop-blur-xl border-b border-[#D4AF37]/20 px-4 pt-2 pb-6 space-y-1 max-h-[calc(100dvh-4rem)] overflow-y-auto">
           {navLinks.map((item) => (
             <NavLink
               key={item.to}

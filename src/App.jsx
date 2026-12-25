@@ -30,7 +30,7 @@ export default function App() {
     <AppProvider>
       <BrowserRouter>
         <ScrollToTop />
-        <div className="min-h-screen flex flex-col bg-[#050D1E] text-slate-100">
+        <div className="min-h-screen flex flex-col bg-[#050D1E] text-slate-100 overflow-x-clip">
           <Navbar />
           <main className="flex-1">
             <Routes>

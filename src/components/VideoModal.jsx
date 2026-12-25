@@ -36,7 +36,7 @@ export default function VideoModal() {
       onClick={() => setActiveVideo(null)}
     >
       <div
-        className="relative w-full max-w-4xl rounded-2xl overflow-hidden glass-card-gold shadow-[0_24px_80px_rgba(0,0,0,0.75)] animate-fade-in-up"
+        className="relative w-full max-w-4xl max-h-[92dvh] overflow-y-auto rounded-2xl glass-card-gold shadow-[0_24px_80px_rgba(0,0,0,0.75)] animate-fade-in-up"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
