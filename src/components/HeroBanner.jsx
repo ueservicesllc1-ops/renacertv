@@ -25,7 +25,7 @@ export default function HeroBanner() {
   // Cuando el slide tiene video, se muestra limpio al frente, sin letras ni filtros encima
   if (videoUrl) {
     return (
-      <section className="relative bg-[#050D1E] pt-16 sm:pt-20 overflow-hidden">
+      <section className="relative bg-[#050D1E] pt-20 sm:pt-24 overflow-hidden">
         <div className="relative w-full aspect-video sm:aspect-auto sm:h-[62vh] lg:h-[80vh] max-h-[84vh] bg-black flex items-center justify-center">
           <video
             key={active.id + '-vid'}
@@ -76,7 +76,7 @@ export default function HeroBanner() {
   }
 
   return (
-    <section className="relative min-h-[72vh] sm:min-h-[82vh] lg:min-h-[88vh] flex items-center overflow-hidden bg-[#050D1E] pt-16 sm:pt-20">
+    <section className="relative min-h-[72vh] sm:min-h-[82vh] lg:min-h-[88vh] flex items-center overflow-hidden bg-[#050D1E] pt-20 sm:pt-24">
       {/* Background image with smooth zoom */}
       <div className="absolute inset-0">
         <img

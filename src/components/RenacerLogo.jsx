@@ -8,7 +8,11 @@ export default function RenacerLogo({
   className = '',
 }) {
   const logoHeight =
-    size === 'sm' ? 'h-9 sm:h-11' : size === 'lg' ? 'h-16 sm:h-20' : 'h-12 sm:h-14';
+    size === 'sm'
+      ? 'h-10 sm:h-12'
+      : size === 'lg'
+        ? 'h-16 sm:h-24'
+        : 'h-12 sm:h-16 lg:h-[68px]';
 
   return (
     <div className={`inline-flex items-center select-none ${className}`}>

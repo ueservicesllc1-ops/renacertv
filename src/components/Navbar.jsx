@@ -39,9 +39,9 @@ export default function Navbar() {
           : 'bg-gradient-to-b from-[#040A18]/90 via-[#040A18]/55 to-transparent border-b border-white/5'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-20 sm:h-24 flex items-center justify-between gap-2 sm:gap-4">
         <Link to="/" className="shrink-0 min-w-0 focus:outline-none">
-          <RenacerLogo size="sm" />
+          <RenacerLogo size="md" />
         </Link>
 
         {/* Menú de escritorio */}
