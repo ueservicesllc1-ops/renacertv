@@ -96,7 +96,7 @@ export default function GlobalAudioPlayer() {
           <div className="min-w-0 flex-1">
             <p className="text-sm font-semibold text-white truncate">{currentTrack.title}</p>
             <p className="text-xs text-[#ECC94B]/90 truncate">
-              {currentTrack.artist || 'Renacer TV'}
+              {currentTrack.artist || 'New Birth TV'}
               {!hasRealAudio && ' • Demo (sin archivo B2 aún)'}
             </p>
           </div>

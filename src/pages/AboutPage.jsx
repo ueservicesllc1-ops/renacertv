@@ -48,7 +48,7 @@ export default function AboutPage() {
               Una voz de <span className="gold-gradient-text">fe y verdad</span> en la televisión digital
             </h1>
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-              <strong>Renacer TV</strong> nació con el sueño de llevar un mensaje cristiano renovador, informativo y relevante a cada hogar. A través de transmisiones en vivo, programas en YouTube, devocionales en audio y cobertura comunitaria, acompañamos el crecimiento espiritual de miles de personas.
+              <strong>New Birth TV (NBTV)</strong> nació con el sueño de llevar un mensaje cristiano renovador, informativo y relevante a cada hogar. A través de transmisiones en vivo, programas en YouTube, devocionales en audio y cobertura comunitaria, acompañamos el crecimiento espiritual de miles de personas.
             </p>
             <div className="pt-2">
               <RenacerLogo size="md" showTagline />
@@ -59,7 +59,7 @@ export default function AboutPage() {
             <div className="relative rounded-3xl overflow-hidden border border-[#D4AF37]/30 shadow-[0_24px_70px_rgba(0,0,0,0.5)]">
               <img
                 src="/images/hero-studio.jpg"
-                alt="Estudio Renacer TV"
+                alt="Estudio New Birth TV"
                 className="w-full h-80 sm:h-96 object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#050D1E]/90 via-transparent to-transparent flex items-end p-6">

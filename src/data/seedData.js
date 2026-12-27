@@ -36,15 +36,15 @@ export const PHOTO_ALBUMS = [
 ];
 
 export const defaultSettings = {
-  channelName: 'Renacer TV',
-  tagline: 'Luz, Esperanza y Verdad para cada hogar',
+  channelName: 'New Birth TV (NBTV)',
+  tagline: 'Televisión Cristiana Online • Luz, Esperanza y Verdad',
   liveStreamUrl: '',
-  liveStreamTitle: 'Señal en Vivo — Renacer TV',
+  liveStreamTitle: 'Señal en Vivo — New Birth TV (NBTV)',
   isLiveActive: true,
   whatsapp: '+1 (809) 555-0194',
   phone: '+1 (809) 555-0100',
-  email: 'contacto@renacertv.org',
-  prayerEmail: 'oracion@renacertv.org',
+  email: 'contacto@newbirthtv.org',
+  prayerEmail: 'oracion@newbirthtv.org',
   address: 'Av. Esperanza #124, Suite 300, Ciudad Central',
   facebook: 'https://facebook.com',
   instagram: 'https://instagram.com',
@@ -123,12 +123,12 @@ export const seedVideos = [
   },
   {
     id: 'vid-2',
-    title: 'Noche de Alabanza y Adoración — En Vivo desde Renacer',
+    title: 'Noche de Alabanza y Adoración — En Vivo desde NBTV',
     description:
       'Un tiempo especial de música, adoración congregacional y oración por las familias y las naciones.',
     youtubeUrl: 'https://www.youtube.com/watch?v=DWcJFNfaw9c',
     category: 'Alabanza',
-    host: 'Ministerio Renacer Worship',
+    host: 'Ministerio NBTV Worship',
     date: '2026-12-18',
     duration: '1:02:40',
     thumbnailUrl: '/images/worship-event.jpg',
@@ -179,7 +179,7 @@ export const seedVideos = [
   },
   {
     id: 'vid-6',
-    title: 'Renacer Noticias — Edición Semanal Comunitaria',
+    title: 'NBTV Noticias — Edición Semanal Comunitaria',
     description:
       'Resumen informativo de actividades misioneras, jornadas médicas gratuitas y testimonios locales.',
     youtubeUrl: 'https://www.youtube.com/watch?v=kgx4WGK0oNU',
@@ -216,7 +216,7 @@ export const seedAudios = [
     duration: '34:18',
     date: '2026-12-21',
     description:
-      'Enseñanza grabada desde el estudio central de Renacer TV sobre descansar en las promesas bíblicas.',
+      'Enseñanza grabada desde el estudio central de New Birth TV sobre descansar en las promesas bíblicas.',
     audioUrl: '',
     isDemo: true,
     coverUrl: '/images/hero-studio.jpg',
@@ -225,7 +225,7 @@ export const seedAudios = [
   {
     id: 'aud-3',
     title: 'Momento de Adoración Instrumental',
-    artist: 'Renacer Worship',
+    artist: 'NBTV Worship',
     category: 'Adoración',
     duration: '15:20',
     date: '2026-12-19',
@@ -269,7 +269,7 @@ export const seedAudios = [
 export const seedPhotos = [
   {
     id: 'pho-1',
-    title: 'Set Principal de Transmisión Renacer TV',
+    title: 'Set Principal de Transmisión New Birth TV',
     album: 'Estudio TV',
     date: '2026-12-19',
     caption: 'Nuestro estudio principal listo para la transmisión dominical en alta definición.',
@@ -321,17 +321,17 @@ export const seedSchedule = [
   // Lunes
   { id: 'sch-1', day: 'Lunes', startTime: '06:00', endTime: '07:00', title: 'Despierta con Fe', host: 'Pr. Daniel Morales', category: 'Devocional', description: 'Inicia el día con oración, lectura bíblica y alabanza.' },
   { id: 'sch-2', day: 'Lunes', startTime: '09:00', endTime: '10:30', title: 'Hogar & Familia', host: 'Dra. Elena Vargas', category: 'Familia', description: 'Consejos prácticos para la vida familiar y el matrimonio.' },
-  { id: 'sch-3', day: 'Lunes', startTime: '12:00', endTime: '13:00', title: 'Renacer Noticias', host: 'Sofía Herrera', category: 'Noticias', description: 'Actualidad informativa con enfoque de valores.' },
+  { id: 'sch-3', day: 'Lunes', startTime: '12:00', endTime: '13:00', title: 'NBTV Noticias', host: 'Sofía Herrera', category: 'Noticias', description: 'Actualidad informativa con enfoque de valores.' },
   { id: 'sch-4', day: 'Lunes', startTime: '18:00', endTime: '19:30', title: 'Palabra que Edifica', host: 'Pr. Andrés Castillo', category: 'Estudio Bíblico', description: 'Enseñanza expositiva de las Escrituras.' },
   { id: 'sch-5', day: 'Lunes', startTime: '20:30', endTime: '22:00', title: 'Noche de Oración', host: 'Equipo Pastoral', category: 'Oración', description: 'Intercedemos en vivo por cada petición enviada.' },
   // Martes
   { id: 'sch-6', day: 'Martes', startTime: '06:00', endTime: '07:00', title: 'Despierta con Fe', host: 'Pr. Daniel Morales', category: 'Devocional', description: 'Devocional matutino en vivo.' },
   { id: 'sch-7', day: 'Martes', startTime: '10:00', endTime: '11:30', title: 'Mujeres de Propósito', host: 'Pastora Carmen León', category: 'Familia', description: 'Inspiración, testimonios y fortaleza espiritual.' },
-  { id: 'sch-8', day: 'Martes', startTime: '15:00', endTime: '16:30', title: 'Melodías del Cielo', host: 'Renacer Worship', category: 'Alabanza', description: 'Bloque musical con la mejor adoración contemporánea.' },
+  { id: 'sch-8', day: 'Martes', startTime: '15:00', endTime: '16:30', title: 'Melodías del Cielo', host: 'NBTV Worship', category: 'Alabanza', description: 'Bloque musical con la mejor adoración contemporánea.' },
   { id: 'sch-9', day: 'Martes', startTime: '19:30', endTime: '21:00', title: 'Estudio Bíblico Profundo', host: 'Pr. Andrés Castillo', category: 'Estudio Bíblico', description: 'Recorrido por libros clave del Nuevo Testamento.' },
   // Miércoles
   { id: 'sch-10', day: 'Miércoles', startTime: '06:00', endTime: '07:00', title: 'Despierta con Fe', host: 'Pr. Daniel Morales', category: 'Devocional', description: 'Oración matutina y promesa del día.' },
-  { id: 'sch-11', day: 'Miércoles', startTime: '12:00', endTime: '13:00', title: 'Renacer Noticias', host: 'Sofía Herrera', category: 'Noticias', description: 'Resumen de la mitad de semana.' },
+  { id: 'sch-11', day: 'Miércoles', startTime: '12:00', endTime: '13:00', title: 'NBTV Noticias', host: 'Sofía Herrera', category: 'Noticias', description: 'Resumen de la mitad de semana.' },
   { id: 'sch-12', day: 'Miércoles', startTime: '19:00', endTime: '21:00', title: 'Servicio de Mitad de Semana', host: 'Congregación Central', category: 'Culto', description: 'Transmisión en vivo de alabanza y predicación.' },
   // Jueves
   { id: 'sch-13', day: 'Jueves', startTime: '06:00', endTime: '07:00', title: 'Despierta con Fe', host: 'Pr. Daniel Morales', category: 'Devocional', description: 'Inicia tu jueves con propósito y paz.' },
@@ -340,16 +340,16 @@ export const seedSchedule = [
   { id: 'sch-16', day: 'Jueves', startTime: '20:00', endTime: '21:30', title: 'Clamor por las Familias', host: 'Pastora Carmen León', category: 'Oración', description: 'Programa especial de oración e intercesión.' },
   // Viernes
   { id: 'sch-17', day: 'Viernes', startTime: '06:00', endTime: '07:00', title: 'Despierta con Fe', host: 'Pr. Daniel Morales', category: 'Devocional', description: 'Palabra de aliento para cerrar la semana laboral.' },
-  { id: 'sch-18', day: 'Viernes', startTime: '12:00', endTime: '13:00', title: 'Renacer Noticias', host: 'Sofía Herrera', category: 'Noticias', description: 'Edición especial de cierre de semana.' },
-  { id: 'sch-19', day: 'Viernes', startTime: '19:30', endTime: '21:30', title: 'Noche de Alabanza y Testimonios', host: 'Renacer Worship', category: 'Alabanza', description: 'Música en vivo e historias reales de transformación.' },
+  { id: 'sch-18', day: 'Viernes', startTime: '12:00', endTime: '13:00', title: 'NBTV Noticias', host: 'Sofía Herrera', category: 'Noticias', description: 'Edición especial de cierre de semana.' },
+  { id: 'sch-19', day: 'Viernes', startTime: '19:30', endTime: '21:30', title: 'Noche de Alabanza y Testimonios', host: 'NBTV Worship', category: 'Alabanza', description: 'Música en vivo e historias reales de transformación.' },
   // Sábado
-  { id: 'sch-20', day: 'Sábado', startTime: '08:00', endTime: '09:30', title: 'Renacer Kids', host: 'Ministerio Infantil', category: 'Infantil', description: 'Historias bíblicas, canciones y valores para los más pequeños.' },
+  { id: 'sch-20', day: 'Sábado', startTime: '08:00', endTime: '09:30', title: 'NBTV Kids', host: 'Ministerio Infantil', category: 'Infantil', description: 'Historias bíblicas, canciones y valores para los más pequeños.' },
   { id: 'sch-21', day: 'Sábado', startTime: '11:00', endTime: '12:30', title: 'Sembrando Esperanza (Misiones)', host: 'Equipo Misionero', category: 'Comunidad', description: 'Reportajes de labor social y evangelismo.' },
-  { id: 'sch-22', day: 'Sábado', startTime: '16:00', endTime: '18:00', title: 'Maratón de Programas Destacados', host: 'Renacer TV', category: 'Especial', description: 'Repetición de las mejores enseñanzas de la semana.' },
+  { id: 'sch-22', day: 'Sábado', startTime: '16:00', endTime: '18:00', title: 'Maratón de Programas Destacados', host: 'New Birth TV', category: 'Especial', description: 'Repetición de las mejores enseñanzas de la semana.' },
   // Domingo
   { id: 'sch-23', day: 'Domingo', startTime: '08:00', endTime: '09:30', title: 'Mañana de Gratitud', host: 'Pr. Andrés Castillo', category: 'Devocional', description: 'Preparando el corazón para el día del Señor.' },
   { id: 'sch-24', day: 'Domingo', startTime: '10:00', endTime: '12:30', title: 'Culto Dominical en Vivo', host: 'Pr. Daniel Morales', category: 'Culto', description: 'Nuestra transmisión central de adoración y palabra.' },
-  { id: 'sch-25', day: 'Domingo', startTime: '18:00', endTime: '20:00', title: 'Edición Especial de Adoración', host: 'Renacer Worship', category: 'Alabanza', description: 'Cerramos la semana exaltando el nombre de Dios.' },
+  { id: 'sch-25', day: 'Domingo', startTime: '18:00', endTime: '20:00', title: 'Edición Especial de Adoración', host: 'NBTV Worship', category: 'Alabanza', description: 'Cerramos la semana exaltando el nombre de Dios.' },
 ];
 
 export const seedMessages = [
@@ -371,7 +371,7 @@ export const seedMessages = [
     email: 'carlos@ejemplo.com',
     phone: '+1 809 555 2233',
     subject: 'Información sobre transmisiones especiales',
-    message: 'Saludos, nos gustaría conocer cómo compartir un evento comunitario en Renacer Noticias.',
+    message: 'Saludos, nos gustaría conocer cómo compartir un evento comunitario en NBTV Noticias.',
     status: 'pendiente',
     createdAt: '2026-12-22T09:10:00Z',
   },

@@ -42,7 +42,7 @@ export default function HomePage() {
             <div>
               <p className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#ECC94B]">
                 <span className="w-2 h-2 rounded-full bg-red-500 animate-live-dot" />
-                {current ? `Ahora en vivo • ${today}` : `Hoy en Renacer TV • ${today}`}
+                {current ? `Ahora en vivo • ${today}` : `Hoy en NBTV • ${today}`}
               </p>
               <h3 className="font-display font-bold text-lg sm:text-xl text-white mt-0.5">
                 {current ? current.title : next?.title || 'Programación Continua 24/7'}
@@ -167,7 +167,7 @@ export default function HomePage() {
             <div className="relative rounded-2xl overflow-hidden border border-[#D4AF37]/25 shadow-xl">
               <img
                 src="/images/audio-studio.jpg"
-                alt="Cabina de audio Renacer TV"
+                alt="Cabina de audio New Birth TV"
                 className="w-full h-44 object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#050D1E]/90 via-transparent to-transparent flex items-end p-4">
@@ -241,7 +241,7 @@ export default function HomePage() {
               Televisión con propósito y <span className="gold-gradient-text">valores eternos</span>
             </h2>
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-              En Renacer TV creemos que los medios digitales son una plataforma poderosa para informar, edificar y llevar el evangelio de Jesucristo a cada rincón del planeta con excelencia, claridad y amor.
+              En New Birth TV (NBTV) creemos que los medios digitales son una plataforma poderosa para informar, edificar y llevar el evangelio de Jesucristo a cada rincón del planeta con excelencia, claridad y amor.
             </p>
             <div className="grid grid-cols-3 gap-4 pt-2 border-t border-white/10">
               {[
@@ -261,7 +261,7 @@ export default function HomePage() {
                 to="/nosotros"
                 className="inline-flex items-center gap-2 text-sm font-semibold text-[#F8E28B] hover:text-white transition-colors"
               >
-                Conoce más sobre Renacer TV
+                Conoce más sobre New Birth TV
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>

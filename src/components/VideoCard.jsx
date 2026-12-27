@@ -73,7 +73,7 @@ export default function VideoCard({ video }) {
         <div className="flex items-center justify-between text-xs text-slate-400 pt-2 border-t border-white/8">
           <span className="inline-flex items-center gap-1.5 truncate">
             <User className="w-3.5 h-3.5 text-[#ECC94B] shrink-0" />
-            <span className="truncate">{video.host || 'Renacer TV'}</span>
+            <span className="truncate">{video.host || 'New Birth TV'}</span>
           </span>
           {video.date && <span className="shrink-0 ml-2">{video.date}</span>}
         </div>

@@ -45,7 +45,7 @@ export default function LiveModal() {
               En Vivo
             </span>
             <h3 className="font-display font-semibold text-white text-sm sm:text-base">
-              {settings.liveStreamTitle || 'Señal en Vivo — Renacer TV'}
+              {settings.liveStreamTitle || 'Señal en Vivo — New Birth TV (NBTV)'}
             </h3>
           </div>
           <button
@@ -61,7 +61,7 @@ export default function LiveModal() {
           {embedUrl ? (
             <iframe
               src={embedUrl}
-              title="Señal en Vivo Renacer TV"
+              title="Señal en Vivo New Birth TV"
               className="w-full h-full"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
@@ -72,7 +72,7 @@ export default function LiveModal() {
             <div className="relative w-full h-full flex flex-col items-center justify-center text-center px-6 overflow-hidden">
               <img
                 src="/images/hero-studio.jpg"
-                alt="Estudio Renacer TV"
+                alt="Estudio New Birth TV"
                 className="absolute inset-0 w-full h-full object-cover opacity-30"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#050D1E] via-[#050D1E]/70 to-[#050D1E]/50" />

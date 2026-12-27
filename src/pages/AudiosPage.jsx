@@ -29,7 +29,7 @@ export default function AudiosPage() {
         <div className="relative rounded-3xl overflow-hidden border border-[#D4AF37]/25 mb-10">
           <img
             src="/images/audio-studio.jpg"
-            alt="Estudio de audio Renacer TV"
+            alt="Estudio de audio New Birth TV"
             className="w-full h-56 sm:h-64 object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#040A18]/95 via-[#050D1E]/80 to-[#050D1E]/40 flex items-center">

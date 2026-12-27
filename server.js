@@ -191,5 +191,5 @@ app.use((_req, res) => {
 });
 
 app.listen(PORT, '0.0.0.0', () => {
-  console.log(`Renacer TV corriendo en puerto ${PORT}`);
+  console.log(`New Birth TV (NBTV) corriendo en puerto ${PORT}`);
 });

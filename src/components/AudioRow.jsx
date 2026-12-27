@@ -60,7 +60,7 @@ export default function AudioRow({ track }) {
           {track.title}
         </h3>
         <p className="text-xs text-slate-400 truncate mt-0.5">
-          {track.artist || 'Renacer TV'}
+          {track.artist || 'New Birth TV'}
           {track.date ? ` • ${track.date}` : ''}
         </p>
       </div>

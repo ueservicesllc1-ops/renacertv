@@ -25,7 +25,7 @@ export default function GalleryPage() {
             Galería de <span className="gold-gradient-text">Fotos</span>
           </h1>
           <p className="text-sm sm:text-base text-slate-400">
-            Momentos de adoración, eventos especiales, labor comunitaria y la vida detrás de cámaras en Renacer TV.
+            Momentos de adoración, eventos especiales, labor comunitaria y la vida detrás de cámaras en New Birth TV (NBTV).
           </p>
         </div>
 

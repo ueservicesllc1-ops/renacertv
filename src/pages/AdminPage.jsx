@@ -394,7 +394,7 @@ export default function AdminPage() {
         <div className="glass-card-gold rounded-2xl p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
             <div className="flex flex-wrap items-center gap-2">
-              <h1 className="font-display font-bold text-2xl text-white">Panel Renacer TV</h1>
+              <h1 className="font-display font-bold text-2xl text-white">Panel New Birth TV (NBTV)</h1>
               <span
                 className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider border ${
                   dataSource === 'firestore'

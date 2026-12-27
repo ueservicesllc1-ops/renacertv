@@ -98,7 +98,7 @@ export default function HeroBanner() {
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0E244F]/75 border border-[#D4AF37]/40 backdrop-blur-md">
             <span className="w-2 h-2 rounded-full bg-[#ECC94B] animate-live-dot" />
             <span className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.18em] text-[#F8E28B]">
-              {active.badge || 'RENACER TV EN VIVO'}
+              {active.badge || 'NBTV EN VIVO'}
             </span>
           </div>
 
