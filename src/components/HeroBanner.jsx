@@ -26,15 +26,15 @@ export default function HeroBanner() {
   if (videoUrl) {
     return (
       <section className="relative bg-[#050D1E] pt-20 sm:pt-24 overflow-hidden">
-        <div className="relative w-full aspect-video sm:aspect-auto sm:h-[62vh] lg:h-[80vh] max-h-[84vh] bg-black flex items-center justify-center">
+        <div className="relative w-full aspect-video sm:aspect-auto sm:h-[62vh] lg:h-[80vh] max-h-[84vh] bg-[#050D1E] flex items-center justify-center">
           <video
             key={active.id + '-vid'}
             src={videoUrl}
-            poster={bgUrl}
             autoPlay
             loop
             muted
             playsInline
+            preload="auto"
             className="relative z-10 w-full h-full object-contain sm:object-cover"
           />
 
