@@ -65,7 +65,7 @@ export const seedHeroSlides = [
     primaryAction: 'live',
     secondaryCta: 'Explorar programas',
     secondaryLink: '/programas',
-    videoUrl: '/videos/hero-renacer.mp4',
+    videoUrl: '/videos/hero-nbtv.mp4',
     imageUrl: '/images/hero-studio.jpg',
     order: 1,
     active: true,

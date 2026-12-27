@@ -545,7 +545,7 @@ export default function AdminPage() {
                 <input
                   value={heroForm.videoUrl}
                   onChange={(e) => setHeroForm({ ...heroForm, videoUrl: e.target.value })}
-                  placeholder="/videos/hero-renacer.mp4 o URL de B2"
+                  placeholder="/videos/hero-nbtv.mp4 o URL de B2"
                   className={inputClass}
                 />
               </div>
